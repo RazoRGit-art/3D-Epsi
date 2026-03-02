@@ -11,3 +11,8 @@ Modelisation fidele : Recréer l'architecture, les salles de classe et les espac
 Optimisation : S'assurer que les modèles 3D sont optimisés pour tourner de manière fluide dans des environnements virtuels ou web.
 
 Immersion : Offrir aux utilisateurs la possibilité de découvrir le campus virtuellement.
+
+
+
+
+Lien du projet CoSpaces : https://edu.delightex.com/CBS-MDK
